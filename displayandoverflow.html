@@ -1,0 +1,73 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Display and Overflow</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body>
+
+    <!-- Display Properties -->
+
+    <!-- Inline -->
+    <span class="bg-blue-400 m-2">
+        This is span
+    </span>
+
+    <!-- Block -->
+    <span class="bg-blue-400 m-2 block">
+        This is span
+    </span>
+
+    <!-- Inline Block -->
+    <span class="bg-blue-400 m-2 inline-block w-32 h-12">
+        This is span
+    </span>
+
+    <!-- Inline -->
+    <span class="bg-blue-400 m-2 inline w-32 h-12">
+        This is span
+    </span>
+
+    <!-- Hidden -->
+    <span class="bg-blue-400 m-2 hidden w-32 h-12">
+        This is span
+    </span>
+
+
+    <!-- Overflow Properties -->
+
+    <!-- Overflow Hidden -->
+    <div class="w-32 h-16 overflow-hidden border">
+        This text is too long and will be clipped.
+    </div>
+
+    <!-- Overflow Auto -->
+    <div class="w-32 h-16 overflow-auto border">
+        Long content here that causes scrolling when required.
+    </div>
+
+    <!-- Overflow Scroll -->
+    <div class="w-32 h-16 overflow-scroll border">
+        Long content here with forced scrollbars.
+    </div>
+
+    <!-- Overflow Visible -->
+    <div class="w-32 h-16 overflow-visible border">
+        This content will overflow outside the box.
+    </div>
+
+    <!-- Horizontal Scroll and Vertical Hidden -->
+    <div class="w-32 h-16 overflow-x-scroll overflow-y-hidden border">
+        Horizontal scrolling content only
+    </div>
+
+    <!-- Text Truncate -->
+    <div class="w-32 truncate border">
+        This text will be truncated with dots.
+    </div>
+
+</body>
+</html>
