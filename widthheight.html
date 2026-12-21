@@ -1,0 +1,239 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tailwind CSS - Width & Height</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body>
+
+    <!-- ================================= -->
+    <!-- 1. FIXED WIDTH -->
+    <!-- ================================= -->
+
+    <h2>1. Fixed Width</h2>
+
+    <div class="border-2 m-2 p-2 w-16">
+        Width 16
+    </div>
+
+    <div class="border-2 m-2 p-2 w-32">
+        Width 32
+    </div>
+
+    <div class="border-2 m-2 p-2 w-36">
+        Game of Thrones
+    </div>
+
+    <div class="border-2 m-2 p-2 w-64">
+        Width 64
+    </div>
+
+
+    <!-- ================================= -->
+    <!-- 2. FRACTIONAL WIDTH -->
+    <!-- ================================= -->
+
+    <h2>2. Fractional Width</h2>
+
+    <div class="border-2 m-2 p-2 w-1/2">
+        Width 1/2 (50%)
+    </div>
+
+    <div class="border-2 m-2 p-2 w-1/3">
+        Width 1/3 (33.33%)
+    </div>
+
+    <div class="border-2 m-2 p-2 w-1/4">
+        Width 1/4 (25%)
+    </div>
+
+    <div class="border-2 m-2 p-2 w-full">
+        Full Width (100%)
+    </div>
+
+    <div class="border-2 m-2 p-2 w-screen">
+        Screen Width (100vw)
+    </div>
+
+
+    <!-- ================================= -->
+    <!-- 3. MINIMUM WIDTH -->
+    <!-- ================================= -->
+
+    <h2>3. Minimum Width</h2>
+
+    <div class="min-w-16 bg-blue-200 p-2 m-2">
+        Minimum Width 16
+    </div>
+
+    <div class="min-w-32 bg-blue-300 p-2 m-2">
+        Minimum Width 32
+    </div>
+
+    <div class="min-w-64 bg-blue-400 p-2 m-2">
+        Minimum Width 64
+    </div>
+
+    <div class="min-w-full bg-blue-500 p-2 m-2">
+        Minimum Full Width
+    </div>
+
+
+    <!-- ================================= -->
+    <!-- 4. MAXIMUM WIDTH -->
+    <!-- ================================= -->
+
+    <h2>4. Maximum Width</h2>
+
+    <div class="max-w-sm bg-indigo-200 p-2 m-2">
+        Maximum Width Small
+    </div>
+
+    <div class="max-w-md bg-indigo-300 p-2 m-2">
+        Maximum Width Medium
+    </div>
+
+    <div class="max-w-lg bg-indigo-400 p-2 m-2">
+        Maximum Width Large
+    </div>
+
+
+    <!-- ================================= -->
+    <!-- 5. FIXED HEIGHT -->
+    <!-- ================================= -->
+
+    <h2>5. Fixed Height</h2>
+
+    <div class="h-16 bg-red-200 m-2">
+        Height 16
+    </div>
+
+    <div class="h-32 bg-red-300 m-2">
+        Height 32
+    </div>
+
+    <div class="h-64 bg-red-400 m-2">
+        Height 64
+    </div>
+
+
+    <!-- ================================= -->
+    <!-- 6. FRACTIONAL HEIGHT -->
+    <!-- ================================= -->
+
+    <h2>6. Fractional Height</h2>
+
+    <div class="h-screen bg-gray-200 p-2">
+
+        <div class="border-2 rounded-lg bg-green-600 text-white m-2 p-2 w-1/3 h-1/2">
+            Height 1/2 (50%)
+        </div>
+
+    </div>
+
+
+    <!-- ================================= -->
+    <!-- 7. FULL HEIGHT -->
+    <!-- ================================= -->
+
+    <h2>7. Full Height</h2>
+
+    <div class="h-64 bg-purple-200">
+
+        <div class="h-full bg-purple-500 text-white p-2">
+            Full Height of Parent
+        </div>
+
+    </div>
+
+
+    <!-- ================================= -->
+    <!-- 8. MINIMUM HEIGHT -->
+    <!-- ================================= -->
+
+    <h2>8. Minimum Height</h2>
+
+    <div class="min-h-screen bg-gray-200 p-4">
+        Minimum Full Screen Height
+    </div>
+
+
+    <!-- ================================= -->
+    <!-- 9. MAXIMUM HEIGHT -->
+    <!-- ================================= -->
+
+    <h2>9. Maximum Height</h2>
+
+    <div class="max-h-64 overflow-y-auto bg-pink-200 p-4">
+
+        <p>Content with Maximum Height</p>
+        <p>Line 1</p>
+        <p>Line 2</p>
+        <p>Line 3</p>
+        <p>Line 4</p>
+        <p>Line 5</p>
+        <p>Line 6</p>
+        <p>Line 7</p>
+        <p>Line 8</p>
+        <p>Line 9</p>
+        <p>Line 10</p>
+        <p>Line 11</p>
+        <p>Line 12</p>
+
+    </div>
+
+
+    <!-- ================================= -->
+    <!-- 10. ASPECT RATIO -->
+    <!-- ================================= -->
+
+    <h2>10. Aspect Ratio</h2>
+
+    <div class="aspect-video bg-black text-white m-2 p-4">
+        16:9 Video Container
+    </div>
+
+    <div class="aspect-square bg-yellow-200 m-2 p-4">
+        Square Container (1:1)
+    </div>
+
+
+    <!-- ================================= -->
+    <!-- 11. AUTO WIDTH & HEIGHT -->
+    <!-- ================================= -->
+
+    <h2>11. Auto Width & Height</h2>
+
+    <div class="w-auto h-auto bg-teal-200 p-4 m-2">
+        Size adjusts to content
+    </div>
+
+
+    <!-- ================================= -->
+    <!-- 12. PRACTICAL EXAMPLE - CARD -->
+    <!-- ================================= -->
+
+    <h2>12. Practical Example - Card</h2>
+
+    <div class="w-64 p-4 bg-white border rounded-lg shadow m-2">
+
+        <h3 class="text-lg font-semibold mb-2">
+            Card Title
+        </h3>
+
+        <p class="text-sm text-gray-600">
+            This is a simple card component created using Tailwind CSS utilities.
+        </p>
+
+        <button class="mt-4 px-4 py-2 bg-blue-500 text-white rounded">
+            Read More
+        </button>
+
+    </div>
+
+</body>
+</html>
