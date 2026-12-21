@@ -1,0 +1,157 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flexbox in Tailwind CSS</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body>
+
+    <!-- 1. Flex Column -->
+    <div class="flex flex-col">
+        <div class="p-2 bg-green-400 m-2">Rvaivarman</div>
+        <div class="m-2 bg-green-400 p-2">Rvaivarman 122</div>
+    </div>
+
+
+    <!-- 2. Flex -->
+    <div class="flex border">
+        <div class="p-2 bg-blue-200">Item 1</div>
+        <div class="p-2 bg-blue-300">Item 2</div>
+    </div>
+
+
+    <!-- 3. Flex Direction -->
+
+    <!-- Row -->
+    <div class="flex flex-row border m-2">
+        <div class="bg-yellow-200 p-2">One</div>
+        <div class="bg-yellow-300 p-2">Two</div>
+    </div>
+
+    <!-- Column -->
+    <div class="flex flex-col border m-2">
+        <div class="bg-yellow-200 p-2">One</div>
+        <div class="bg-yellow-300 p-2">Two</div>
+    </div>
+
+
+    <!-- 4. Justify Content -->
+
+    <div class="flex justify-start border m-2">
+        <div class="bg-purple-200 p-2">Start</div>
+        <div class="bg-purple-300 p-2">Item 2</div>
+    </div>
+
+    <div class="flex justify-center border m-2">
+        <div class="bg-purple-200 p-2">Center</div>
+        <div class="bg-purple-300 p-2">Item 2</div>
+    </div>
+
+    <div class="flex justify-end border m-2">
+        <div class="bg-purple-200 p-2">End</div>
+        <div class="bg-purple-300 p-2">Item 2</div>
+    </div>
+
+    <div class="flex justify-between border m-2">
+        <div class="bg-purple-200 p-2">Between</div>
+        <div class="bg-purple-300 p-2">Item 2</div>
+    </div>
+
+    <div class="flex justify-around border m-2">
+        <div class="bg-purple-200 p-2">Around</div>
+        <div class="bg-purple-300 p-2">Item 2</div>
+    </div>
+
+    <div class="flex justify-evenly border m-2">
+        <div class="bg-purple-200 p-2">Evenly</div>
+        <div class="bg-purple-300 p-2">Item 2</div>
+    </div>
+
+
+    <!-- 5. Gap -->
+    <div class="flex gap-2 m-2">
+        <div class="bg-pink-200 p-2">1</div>
+        <div class="bg-pink-300 p-2">2</div>
+    </div>
+
+
+    <!-- 6. Flex Wrap -->
+<!-- 
+flex-wrap	Items move to next line
+flex-nowrap	Items stay in one line -->
+
+
+    <!-- No Wrap -->
+    <div class="flex flex-nowrap border m-2">
+        <div class="w-32 bg-blue-200 p-2">Item 1</div>
+        <div class="w-32 bg-blue-300 p-2">Item 2</div>
+        <div class="w-32 bg-blue-400 p-2">Item 3</div>
+    </div>
+
+    <!-- Wrap -->
+    <div class="flex gap-45 flex-wrap border m-2">
+        <div class="w-32 bg-blue-200 p-2">1</div>
+        <div class="w-32 bg-blue-300 p-2">2</div>
+        <div class="w-32 bg-blue-400 p-2">3</div>
+    </div>
+
+
+    <!-- 7. Flex Grow -->               
+    <div class="flex m-2">
+        <div class="flex-1 bg-green-200 p-2">Flexible</div>
+        <div class="bg-green-300 p-2">Fixed</div>
+    </div>
+
+
+    <!-- 8. Flex Shrink -->
+    <div class="flex m-2">
+        <div class="flex-shrink-0 w-32 bg-red-200 p-2">No shrink</div>
+        <div class="flex-1 bg-red-300 p-2">Flexible</div>
+    </div>
+
+
+    <!-- 9. Order -->
+    <div class="flex m-2">
+        <div class="order-2 bg-gray-200 p-2">Second</div>
+        <div class="order-1 bg-gray-300 p-2">First</div>
+    </div>
+
+
+    <!-- 10. Align Items -->
+
+    <div class="flex items-start h-24 border m-2">
+        <div class="bg-orange-200 p-2">Start</div>
+        <div class="bg-orange-300 p-2">Item 2</div>
+    </div>
+
+    <div class="flex items-center h-24 border m-2">
+        <div class="bg-orange-200 p-2">Center</div>
+        <div class="bg-orange-300 p-2">Item 2</div>
+    </div>
+
+    <div class="flex items-end h-24 border m-2">
+        <div class="bg-orange-200 p-2">End</div>
+        <div class="bg-orange-300 p-2">Item 2</div>
+    </div>
+
+    <div class="flex items-stretch h-24 border m-2">
+        <div class="bg-orange-200 p-2">Stretch</div>
+        <div class="bg-orange-300 p-2">Item 2</div>
+    </div>
+
+
+    <!-- 11. Navbar Example -->
+    <nav class="flex justify-between items-center p-4 border">
+        <h1 class="font-bold">Logo</h1>
+
+        <div class="flex gap-4 ">
+            <a href="#" class="underline">Home</a>
+            <a href="#">About</a>
+        </div>
+    </nav>
+
+</body>
+</html>
