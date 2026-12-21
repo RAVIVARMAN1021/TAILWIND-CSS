@@ -1,0 +1,102 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grid in Tailwind CSS</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body>
+
+    <!-- 1. Basic Grid -->
+    <div class="grid border gap-2 m-2">
+        <div class="bg-blue-200 p-2">Item 1</div>
+        <div class="bg-blue-300 p-2">Item 2</div>
+    </div>
+
+
+    <!-- 2. Grid Columns - 2 Columns -->
+    <div class="grid grid-cols-2 gap-2 m-2">
+        <div class="bg-green-200 p-2">1</div>
+        <div class="bg-green-300 p-2">2</div>
+    </div>
+
+
+    <!-- 3. Grid Columns - 3 Columns -->
+    <div class="grid grid-cols-3 gap-2 m-2">
+        <div class="bg-green-200 p-2">1</div>
+        <div class="bg-green-300 p-2">2</div>
+        <div class="bg-green-400 p-2">3</div>
+    </div>
+
+
+    <!-- 4. Grid Rows -->
+    <div class="grid grid-rows-3 gap-2 h-48 m-2">
+        <div class="bg-pink-200 p-2">Row 1</div>
+        <div class="bg-pink-300 p-2">Row 2</div>
+        <div class="bg-pink-400 p-2">Row 3</div>
+    </div>
+
+
+    <!-- 5. Grid with 3 Columns and Gap -->
+    <div class="grid grid-cols-3 gap-4 m-2">
+        <div class="bg-blue-200 p-2">1</div>
+        <div class="bg-blue-300 p-2">2</div>
+        <div class="bg-blue-400 p-2">3</div>
+        <div class="bg-blue-200 p-2">4</div>
+        <div class="bg-blue-300 p-2">5</div>
+        <div class="bg-blue-400 p-2">6</div>
+    </div>
+
+
+    <!-- 6. Column Gap and Row Gap -->
+    <div class="grid grid-cols-3 gap-x-6 gap-y-2 m-2">
+        <div class="bg-orange-200 p-2">1</div>
+        <div class="bg-orange-300 p-2">2</div>
+        <div class="bg-orange-400 p-2">3</div>
+        <div class="bg-orange-200 p-2">4</div>
+        <div class="bg-orange-300 p-2">5</div>
+        <div class="bg-orange-400 p-2">6</div>
+    </div>
+
+
+    <!-- 7. Column Span -->
+    <div class="grid grid-cols-4 gap-2 m-2">
+        <div class="col-span-2 bg-yellow-200 p-2">Span 2</div>
+        <div class="bg-yellow-300 p-2">1</div>
+        <div class="bg-yellow-400 p-2">1</div>
+    </div>
+
+
+    <!-- 8. Row Span -->
+    <div class="grid grid-rows-3 grid-cols-3 gap-2 h-48 m-2">
+        <div class="row-span-2 bg-purple-200 p-2">Tall</div>
+        <div class="bg-purple-300 p-2">1</div>
+        <div class="bg-purple-400 p-2">2</div>
+        <div class="bg-purple-300 p-2">3</div>
+        <div class="bg-purple-400 p-2">4</div>
+    </div>
+
+
+    <!-- 9. Responsive Grid -->
+    <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4 m-2">
+        <div class="bg-gray-200 p-4">1</div>
+        <div class="bg-gray-300 p-4">2</div>
+        <div class="bg-gray-400 p-4">3</div>
+    </div>
+
+
+    <!-- 10. Sidebar and Main Content Layout -->
+    <div class="grid grid-cols-4 gap-4 m-2">
+        <aside class="col-span-1 bg-gray-200 p-4">
+            Sidebar
+        </aside>
+
+        <main class="col-span-3 bg-gray-300 p-4">
+            Content
+        </main>
+    </div>
+
+</body>
+</html>
