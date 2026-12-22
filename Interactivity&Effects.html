@@ -1,0 +1,284 @@
+
+# Tailwind CSS – Interactive States, Dark Mode & Effects
+
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tailwind CSS Practice</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body class="m-4 dark:bg-gray-800">
+
+<!-- ================================================== -->
+<!-- TOPIC 1: HOVER STATE -->
+<!-- hover: Changes the style when the mouse moves over an element -->
+<!-- ================================================== -->
+
+<button class="bg-green-400 rounded-lg p-2 hover:bg-blue-600 hover:underline">
+    Click Me
+</button>
+
+<br><br>
+
+<!-- Hover on parent element changes child element using group-hover -->
+<div class="group border p-4 rounded hover:bg-gray-100 cursor-pointer">
+    <p class="text-gray-700 group-hover:text-red-500 font-bold">
+        Hover the box to change my color!
+    </p>
+</div>
+
+<br><br>
+
+<!-- Another group-hover example -->
+<!-- When hovering over the parent, both child text colors change -->
+<div class="group bg-gray-100 p-4 rounded hover:scale-105 transition duration-400 ease-in-out shadow-md hover:shadow-xl opacity-80">
+    <div class="group-hover:text-red-500">varman</div>
+    <div class="group-hover:text-red-500">solo_king</div>
+</div>
+
+<br><br>
+
+<!-- Simple background color change on hover -->
+<div class="bg-purple-500 text-white p-4 rounded transition hover:bg-purple-700">
+    Smooth Background Change
+</div>
+
+<br><br>
+
+<!-- Hover scale effect -->
+<div class="bg-indigo-500 p-4 text-white rounded transition hover:scale-110 inline-block">
+    Zoom on Hover
+</div>
+
+<br><br>
+
+<!-- ================================================== -->
+<!-- TOPIC 2: FOCUS STATE -->
+<!-- focus: Applies styles when an input receives focus -->
+<!-- ================================================== -->
+
+<input type="text" class="border focus:ring-2 focus:ring-red-500">
+
+<br><br>
+
+<!-- Focus outline and ring -->
+<input
+    class="border border-gray-300 px-3 py-2 rounded focus:outline-none focus:ring-2 focus:ring-blue-500"
+    placeholder="Focus me..."
+>
+
+<br><br>
+
+<!-- Focus changes the border and adds a blue ring -->
+<label class="block mb-2 text-sm font-medium text-gray-700">
+    Email Address
+</label>
+
+<input
+    type="email"
+    class="w-full border border-gray-300 px-4 py-2 rounded-lg outline-none focus:ring-2 focus:ring-blue-500 focus:border-blue-500"
+    placeholder="Enter your email"
+>
+
+<br><br>
+
+<!-- ================================================== -->
+<!-- TOPIC 3: ACTIVE STATE -->
+<!-- active: Applies styles while an element is being clicked -->
+<!-- ================================================== -->
+
+<button class="bg-pink-500 text-white px-4 py-2 rounded active:scale-95 transition">
+    Click Me
+</button>
+
+<br><br>
+
+<!-- Another active state example -->
+<!-- Button becomes slightly smaller when clicked -->
+<button class="bg-green-500 text-white px-4 py-2 rounded active:scale-95 transition">
+    Click Me
+</button>
+
+<br><br>
+
+<!-- ================================================== -->
+<!-- TOPIC 4: DISABLED STATE -->
+<!-- disabled: Styles an element when it is disabled -->
+<!-- ================================================== -->
+
+<button disabled class="bg-blue-500 text-white px-4 py-2 rounded disabled:opacity-50 disabled:cursor-not-allowed">
+    Processing...
+</button>
+
+<br><br>
+
+<!-- Disabled checkbox becomes partially transparent -->
+<input type="checkbox" class="accent-red-500 disabled:opacity-50" disabled>
+
+<br><br>
+
+<!-- ================================================== -->
+<!-- TOPIC 5: DARK MODE -->
+<!-- dark: Applies styles when dark mode is active -->
+<!-- ================================================== -->
+
+<!-- Dark mode background for the body -->
+<button class="bg-green-400 rounded-lg p-2 dark:bg-gray-200">
+    Click Me
+</button>
+
+<br><br>
+
+<!-- Dark mode card example -->
+<!-- The parent has the dark class to activate dark variants inside it -->
+<div class="dark p-4 bg-gray-100 dark:bg-gray-800 rounded">
+
+    <div class="bg-white dark:bg-gray-900 border dark:border-gray-700 p-6 rounded-lg shadow">
+
+        <h3 class="text-gray-900 dark:text-white font-bold text-xl">
+            Dark Mode Card
+        </h3>
+
+        <p class="text-gray-600 dark:text-gray-300 mt-2">
+            This text turns gray-300 in dark mode, while the background turns dark gray.
+        </p>
+
+        <button class="mt-4 px-4 py-2 bg-blue-500 text-white dark:bg-blue-600 rounded">
+            Action
+        </button>
+
+    </div>
+</div>
+
+<br><br>
+
+<!-- ================================================== -->
+<!-- TOPIC 6: FORM ELEMENTS - CHECKBOX AND RADIO -->
+<!-- accent-color: Changes the color of checkboxes and radio buttons -->
+<!-- ================================================== -->
+
+<div class="flex items-center gap-4">
+
+    <label class="flex items-center gap-2">
+        <input type="checkbox" class="accent-blue-500 w-5 h-5">
+        Blue Checkbox
+    </label>
+
+    <label class="flex items-center gap-2">
+        <input type="radio" name="radio" class="accent-red-500 w-5 h-5">
+        Red Radio
+    </label>
+
+</div>
+
+<br><br>
+
+<!-- ================================================== -->
+<!-- TOPIC 7: PLACEHOLDER STYLING -->
+<!-- placeholder: Styles the placeholder text inside an input -->
+<!-- ================================================== -->
+
+<input
+    class="w-full border p-2 rounded placeholder-gray-400 focus:placeholder-gray-600"
+    placeholder="I have gray placeholder text"
+>
+
+<br><br>
+
+<!-- ================================================== -->
+<!-- TOPIC 8: TRANSITIONS -->
+<!-- transition: Makes style changes smooth -->
+<!-- duration: Controls transition time -->
+<!-- ease-in-out: Controls transition timing behaviour -->
+<!-- ================================================== -->
+
+<!-- 300ms transition duration -->
+<button class="bg-blue-500 text-white px-4 py-2 rounded transition duration-300 hover:scale-105">
+    300ms Duration
+</button>
+
+<!-- 1000ms transition duration -->
+<button class="bg-blue-500 text-white px-4 py-2 rounded transition duration-1000 hover:scale-105 ml-2">
+    1000ms Duration
+</button>
+
+<br><br>
+
+<!-- Ease-in-out and translate-x -->
+<!-- Moves the element horizontally when hovering -->
+<div class="transition ease-in-out duration-500 hover:translate-x-4 bg-orange-400 p-2 inline-block rounded">
+    Ease In Out
+</div>
+
+<br><br>
+
+<!-- ================================================== -->
+<!-- TOPIC 9: TRANSFORM AND SCALE -->
+<!-- scale: Changes the size of an element -->
+<!-- hover:scale: Increases size when hovering -->
+<!-- ================================================== -->
+
+<button class="bg-blue-500 text-white px-4 py-2 rounded transition duration-300 hover:scale-105">
+    Scale on Hover
+</button>
+
+<br><br>
+
+<!-- ================================================== -->
+<!-- TOPIC 10: BOX SHADOW -->
+<!-- shadow-md: Medium shadow -->
+<!-- hover:shadow-xl: Larger shadow on hover -->
+<!-- ================================================== -->
+
+<div class="shadow-md hover:shadow-xl p-6 bg-white rounded transition duration-300">
+    <h3 class="font-bold">Card with Shadow</h3>
+    <p class="text-gray-600">Hover to elevate this card.</p>
+</div>
+
+<br><br>
+
+<!-- ================================================== -->
+<!-- TOPIC 11: OPACITY -->
+<!-- opacity: Controls the transparency of an element -->
+<!-- opacity-50: 50% opacity -->
+<!-- opacity-100: Fully visible -->
+<!-- ================================================== -->
+
+<div class="bg-black text-white p-2 opacity-50">
+    50% Opacity
+</div>
+
+<br>
+
+<div class="bg-black text-white p-2 opacity-100 mt-2">
+    100% Opacity (Default)
+</div>
+
+<br><br>
+
+<!-- ================================================== -->
+<!-- TOPIC 12: GLASSMORPHISM / BACKDROP BLUR -->
+<!-- backdrop-blur-md: Blurs the background behind an element -->
+<!-- bg-white/30: White background with 30% opacity -->
+<!-- border-white/20: Transparent white border -->
+<!-- ================================================== -->
+
+<div class="relative w-full h-32 bg-[url('https://images.unsplash.com/photo-1500530855697-b586d89ba3ee')] bg-cover bg-center">
+
+    <div class="absolute inset-0 flex items-center justify-center">
+
+        <!-- Glass Effect -->
+        <div class="backdrop-blur-md bg-white/30 border border-white/20 p-4 rounded shadow-lg">
+            <p class="font-bold text-black">Glass Effect</p>
+        </div>
+
+    </div>
+</div>
+
+</body>
+</html>
+
