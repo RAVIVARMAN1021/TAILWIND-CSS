@@ -1,0 +1,58 @@
+
+very usefull refer from:https://tailwindcss.com/docs/installation/using-vite
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Both lists below come from the video titles and chapter names only. I haven't watched either one, so "not listed" means it isn't a chapter, and the topic could still appear inside a project.
+
+Topic	Net Ninja (19 videos)	code io (v4, 3 hrs)
+Setup	Yes, but old (v1)	Yes, v4
+Colours	Yes	Yes
+Fonts and typography	Fonts, custom fonts	Yes, a full chapter (about 24 min)
+Margin and padding	Yes	Yes
+Borders	Yes	Yes
+Width and height	Not listed	Yes
+Display and overflow	Not listed	Yes
+Flexbox	Yes	Yes
+Grid	Yes	Yes
+Responsive classes (md:, lg:)	Yes (#8)	Not listed
+Hover effects	Yes (#15)	Probably in "Interactivity"
+Transitions	Yes (#18)	Maybe in "Interactivity"
+Focus states	Not listed	Probably in “Interactivity”
+Cards	Yes (#9)	Not listed
+Badges	Yes (#10)	Not listed
+Buttons	Yes (#13)	Not listed
+Icons	Yes (#14)	Not listed
+@apply	Yes (#11)	Not listed
+Responsive navbar	Yes (#16-17)	Not listed
+Customizing the config	Yes, but old v1	Not listed
+Full project	No	Yes, a login page and home page
+Dark mode	No	Not listed
+What this means
+code io covers the fundamentals better and in the current version. It adds width and height, display and overflow, and a full typography chapter, plus a project.
+Net Ninja covers the component side. It is the only one with responsive classes, cards, badges, buttons, icons, @apply and the responsive navbar.
+Neither lists dark mode, so learn it from the Tailwind docs.
+What I'd use
+Main course: code io, from the start through the Grid chapter.
+Add from Net Ninja: #8 Responsive Classes, #9 Cards, #10 Badges, #11 @apply, #13 Buttons and #16-17 Responsive Nav. That is about 40 minutes total.
+Finish with: the code io Interactivity chapter and the login and home page project.
+From the docs: the dark mode page.
+
+Skip Net Ninja's setup, config and custom fonts videos. They are old and don't match v4.
+
+If you want, I can regenerate the PDF with this combined Tailwind plan.
