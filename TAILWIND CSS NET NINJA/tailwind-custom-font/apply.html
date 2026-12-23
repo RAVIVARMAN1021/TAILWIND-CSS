@@ -1,0 +1,76 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Tailwind CSS - @apply</title>
+
+    <link rel="stylesheet" href="output.css">
+</head>
+
+
+
+<!-- 
+1. What is @apply?
+@apply is a Tailwind CSS directive used to reuse multiple Tailwind utility classes inside a custom CSS class.
+
+In simple words:
+
+Instead of writing the same Tailwind classes repeatedly in HTML, you can combine them into one custom CSS class using @apply. -->
+
+
+<body class="p-5">
+
+    <!-- TOPIC 1: Basic @apply Button -->
+
+    <h1 class="text-2xl font-bold mb-4">Basic @apply Button</h1>
+
+    <button class="btn-primary">
+        Click Me
+    </button>
+
+    <br><br>
+
+    <!-- TOPIC 2: Reusable Buttons -->
+
+    <h2 class="text-xl font-bold mb-4">Reusable Buttons</h2>
+
+    <button class="btn-primary">Login</button>
+
+    <button class="btn-success">Submit</button>
+
+    <button class="btn-danger">Delete</button>
+
+    <br><br>
+
+    <!-- TOPIC 3: Custom Card -->
+
+    <h2 class="text-xl font-bold mb-4">Custom Card</h2>
+
+    <div class="card">
+        <h3 class="text-xl font-bold">Tailwind CSS</h3>
+        <p>Learning @apply directive.</p>
+    </div>
+
+    <br><br>
+
+    <!-- TOPIC 4: Custom Input -->
+
+    <h2 class="text-xl font-bold mb-4">Custom Input</h2>
+
+    <input type="text" class="custom-input" placeholder="Enter your name">
+
+    <br><br>
+
+    <!-- TOPIC 5: Hover Effect -->
+
+    <h2 class="text-xl font-bold mb-4">Hover Effect</h2>
+
+    <button class="btn-hover">
+        Hover Me
+    </button>
+
+</body>
+</html>
