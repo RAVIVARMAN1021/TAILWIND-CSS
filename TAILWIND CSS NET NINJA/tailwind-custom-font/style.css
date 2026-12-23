@@ -10,3 +10,45 @@
     --font-roboto: "Roboto", sans-serif;
     --font-montserrat: "Montserrat", sans-serif;
 }
+
+
+
+
+
+/* TOPIC 1: Basic Custom Button */
+
+.btn-primary {
+    @apply bg-blue-500 text-white px-4 py-2 rounded-lg;
+}
+
+/* TOPIC 2: Reusable Buttons */
+
+.btn-success {
+    @apply bg-green-500 text-white px-4 py-2 rounded-lg;
+}
+
+.btn-danger {
+    @apply bg-red-500 text-white px-4 py-2 rounded-lg;
+}
+
+/* TOPIC 3: Custom Card */
+
+.card {
+    @apply bg-gray-100 p-5 rounded-xl shadow-md;
+}
+
+/* TOPIC 4: Custom Input */
+
+.custom-input {
+    @apply border border-gray-300 px-4 py-2 rounded-lg outline-none;
+}
+
+/* TOPIC 5: Hover Effect */
+
+.btn-hover {
+    @apply bg-purple-500 text-white px-4 py-2 rounded-lg transition;
+}
+
+.btn-hover:hover {
+    @apply bg-purple-700;
+}
