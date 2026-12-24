@@ -1,0 +1,146 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tailwind CSS - Cards</title>
+
+    <link rel="stylesheet" href="output.css">
+</head>
+
+<body class="bg-gray-100 p-8">
+
+    <h1 class="text-3xl font-bold mb-8">Tailwind CSS Cards</h1>
+
+    <!-- 1. Basic Card -->
+    <h2 class="text-xl font-semibold mb-4">1. Basic Card</h2>
+
+    <div class="bg-white p-6 rounded-lg shadow-md max-w-sm mb-8">
+        <h3 class="text-xl font-bold mb-2">Basic Card</h3>
+        <p class="text-gray-600 mb-4">
+            This is a simple card created using Tailwind CSS.
+        </p>
+        <button class="bg-blue-500 text-white px-4 py-2 rounded-lg">
+            Read More
+        </button>
+    </div>
+
+    <!-- 2. Image Card -->
+    <h2 class="text-xl font-semibold mb-4">2. Image Card</h2>
+
+    <div class="bg-white rounded-lg shadow-md max-w-sm overflow-hidden mb-8">
+
+        <img
+            src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=600"
+            alt="Laptop on desk"
+            class="w-full h-48 object-cover">
+
+        <div class="p-5">
+            <h3 class="text-xl font-bold mb-2">Web Development</h3>
+
+            <p class="text-gray-600 mb-4">
+                Learn HTML, CSS, JavaScript and Tailwind CSS.
+            </p>
+
+            <button class="bg-blue-500 text-white px-4 py-2 rounded-lg">
+                Explore
+            </button>
+        </div>
+
+    </div>
+
+    <!-- 3. Product Card -->
+    <h2 class="text-xl font-semibold mb-4">3. Product Card</h2>
+
+    <div class="bg-white rounded-lg shadow-md max-w-sm p-5 mb-8">
+
+        <span class="bg-red-100 text-red-600 px-3 py-1 rounded-full text-sm">
+            20% OFF
+        </span>
+
+        <h3 class="text-xl font-bold mt-4 mb-2">Wireless Headphones</h3>
+
+        <p class="text-gray-500 mb-3">
+            High-quality wireless headphones.
+        </p>
+
+        <div class="flex items-center gap-3 mb-4">
+            <span class="text-2xl font-bold text-green-600">₹1,599</span>
+            <span class="text-gray-400 line-through">₹1,999</span>
+        </div>
+
+        <button class="bg-blue-600 text-white w-full py-2 rounded-lg hover:bg-blue-700">
+            Buy Now
+        </button>
+
+    </div>
+
+    <!-- 4. Profile Card -->
+    <h2 class="text-xl font-semibold mb-4">4. Profile Card</h2>
+
+    <div class="bg-white rounded-xl shadow-md max-w-sm p-6 text-center mb-8">
+
+        <img
+            src="https://i.pravatar.cc/150?img=12"
+            alt="Profile"
+            class="w-24 h-24 rounded-full mx-auto mb-4">
+
+        <h3 class="text-xl font-bold">John Doe</h3>
+
+        <p class="text-gray-500 mb-4">Frontend Developer</p>
+
+        <button class="bg-blue-500 text-white px-5 py-2 rounded-lg">
+            View Profile
+        </button>
+
+    </div>
+
+    <!-- 5. Horizontal Card -->
+    <h2 class="text-xl font-semibold mb-4">5. Horizontal Card</h2>
+
+    <div class="bg-white rounded-lg shadow-md max-w-xl flex overflow-hidden mb-8">
+
+        <img
+            src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=400"
+            alt="Learning"
+            class="w-1/3 object-cover">
+
+        <div class="p-4">
+            <h3 class="text-lg font-bold mb-2">Online Learning</h3>
+
+            <p class="text-gray-600 text-sm mb-3">
+                Improve your skills with online courses.
+            </p>
+
+            <button class="text-blue-600 font-semibold">
+                Learn More →
+            </button>
+        </div>
+
+    </div>
+
+    <!-- 6. Responsive Card Grid -->
+    <h2 class="text-xl font-semibold mb-4">6. Responsive Card Grid</h2>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+
+        <div class="bg-white p-5 rounded-lg shadow-md">
+            <h3 class="font-bold text-lg mb-2">HTML</h3>
+            <p class="text-gray-600">Structure of web pages.</p>
+        </div>
+
+        <div class="bg-white p-5 rounded-lg shadow-md">
+            <h3 class="font-bold text-lg mb-2">CSS</h3>
+            <p class="text-gray-600">Style and design web pages.</p>
+        </div>
+
+        <div class="bg-white p-5 rounded-lg shadow-md">
+            <h3 class="font-bold text-lg mb-2">Tailwind CSS</h3>
+            <p class="text-gray-600">Build designs using utility classes.</p>
+        </div>
+
+    </div>
+
+</body>
+</html>
